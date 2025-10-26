@@ -1,5 +1,8 @@
-public class soal {
+import java.util.Arrays;
+import java.util.LinkedList;
 
+public class soal {
+    
     public static void main(String[] args) {
         
         // 1.Buatlah sebuah deklarasi variabel dengan tipe data integer yang bernama ‘StrukturBaris’? (15 Poin)
@@ -8,5 +11,30 @@ public class soal {
         // 2.Buatlah sebuah deklarasi variabel dengan tipe data string yang bernama ‘KataBaru’ yang berisi kata ‘Deklarasi tipe data String’? (15 Poin)
         String KataBaru = "Deklarasi tipe data String";
         System.out.println(KataBaru);
+
+        // 3.Buatlah pendeklarasian array satu dimensi dengan nama ‘empatAngka’, tipe data integer, yang berisi angka (07, 10, 20, 23)? Pendeklarasian tersebut dengan menggunakan bahasa pemrograman Java. (15 Poin)
+        int[] empatAngka = {07, 10, 20, 23};
+        System.out.println(Arrays.toString(empatAngka));
+
+        // 4.Buatlah pendeklarasian array dua dimensi dengan nama ‘Angka’, tipe data String, yang terdiri dari tiga baris dan tiga kolom, isi baris dan kolom berisi angka berikut (1, 3, 5, 14, 19, 20, 22, 27, 29) Pendeklarasian tersebut dengan menggunakan bahasa pemrograman Java. (20 Poin)
+        String[][] Angka = {{"1", "3", "5"}, {"14", "19", "20"}, {"22", "27", "29"}};
+        for (int i = 0; i < Angka.length; ++i) {
+            for(int j = 0; j < Angka[i].length; ++j) {
+         System.out.print(Angka[i][j] + " ");
+        }
+        System.out.println();
+        }
+
+        // 5.Buatlah deklarasi linked list dengan nama 'listAngka' yang memiliki list (22, 19, 44, 60, 72), Pendeklarasian tersebut dengan menggunakan bahasa pemrograman Java. (20 Poin)
+        LinkedList<Integer> listAngka = new LinkedList<>();
+
+        listAngka.add(22);
+        listAngka.add(19);
+        listAngka.add(44);
+        listAngka.add(60);
+        listAngka.add(72);
+
+        System.out.println(listAngka);
     }
 }
+
